@@ -1,0 +1,8 @@
+langchain-core
+langchain-text-splitters
+langchain-groq
+langchain-google-genai
+pypdf
+python-dotenv
+flask
+markdown

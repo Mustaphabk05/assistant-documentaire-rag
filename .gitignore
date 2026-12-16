@@ -1,0 +1,12 @@
+# Clés API : ne jamais publier
+.env
+
+# Environnement virtuel
+venv/
+__pycache__/
+
+# Documents de cours et index (contiennent le texte des PDF)
+docs/
+index.json
+
+.vscode/
